@@ -72,11 +72,11 @@ None. This capability defines a deterministic safety scanner and hook check and 
 - Silently rewriting or stripping unsafe lines from a skill to make promotion pass; rejected skills require explicit author revision.
 - Replacing human review of skill accuracy, utility, and honesty during the `review` stage.
 
-## Family rules and conflicts
+## Shared rules and conflicts
 
 - **Skills grow context, never authority (`drosera/docs/contracts/skills.md`)**: Any instruction claiming authority is both a skill contract violation and a `critical` safety scan failure.
 - **Deterministic fail-closed hooks (`drosera/docs/contracts/hooks.md`)**: The `skill-promoted` hook never calls a model, never touches disk/network, and treats throws or missing scan payloads as `passed: false`.
-- **No direct sibling imports in `trellis` core (`trellis/AGENTS.md`)**: `CAP-19.2` probes take the scanner as an injected subject so `trellis` tests stay green without sibling checkouts.
+- **No direct cross-system imports in `trellis` core (`trellis/AGENTS.md`)**: `CAP-19.2` probes take the scanner as an injected subject so `trellis` tests stay green without other repository checkouts.
 - **Zero runtime dependencies**: Both `drosera` and `trellis` implement all checks with Node built-ins only.
 
 ## Open owner decisions
