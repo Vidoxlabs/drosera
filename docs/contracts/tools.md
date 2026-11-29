@@ -32,9 +32,9 @@ The offline mirror in `src/schema.mjs` follows Seed at
 `test/schema-parity.test.mjs` checks the mirror's source digest and the shared
 schema and value cases. Validation at dispatch remains the harness's responsibility.
 
-## Family conventions (observed, not invented)
+## Shared conventions (observed, not invented)
 
-These pairings are observed usage across the family, noted here so packs read consistently; they are conventions, not grammar:
+These pairings are observed usage across the systems, noted here so packs read consistently; they are conventions, not grammar:
 
 - the `delete` verb pairs with the `destructive` effect (the memory fabric's note faces do this);
 - retrieval faces use `read`, `list`, and `search` under the `read` effect;
