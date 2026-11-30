@@ -241,7 +241,7 @@ test('a cookbook dedupes by id', () => {
   assert.equal(book.recipe('missing'), null);
 });
 
-test('end to end: a family memory pack validates face, skill, hook, and recipe together', () => {
+test('end to end: a shared memory pack validates face, skill, hook, and recipe together', () => {
   const tools = toolPack([
     toolFace({ id: 'memory.note.create', effect: 'write', connector: 'memory-binding', summary: 'Add a durable, scoped note.' }),
     toolFace({ id: 'memory.note.list', effect: 'read', connector: 'memory-binding', summary: 'List notes.' }),

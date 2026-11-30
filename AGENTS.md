@@ -4,7 +4,7 @@
 
 ## What this is
 
-Drosera is the tooling fabric in the public bloom agent family. It holds the contracts and modules for what an agent works with beyond its own context: tool faces (the neutral definitions of what can be called), skills (packaged instructions that grow context), hooks (deterministic checks around run events), and cookbooks (recipes that compose published faces and skills).
+Drosera is the tooling fabric across the public agent systems. It holds the contracts and modules for what an agent works with beyond its own context: tool faces (the neutral definitions of what can be called), skills (packaged instructions that grow context), hooks (deterministic checks around run events), and cookbooks (recipes that compose published faces and skills).
 
 This repository holds contracts first, and second a small, dependency-free reference module implementing the pack formats and validation rules. Nothing here is a server, a deployed skill registry, or a connector runtime.
 
@@ -31,7 +31,7 @@ These rules bind contributions to this repository and the code it accepts:
 - Skills grow context, never authority. Loading a skill admits no effects, unlocks no domains, and grants no scope beyond what the run already has.
 - Hooks are deterministic code, fail closed. A hook record without a check function is not a hook. A hook that needs a model is not a hook; it is a specialist's job. A check that throws is a failed check, never a skipped one.
 - Cookbooks resolve their references at validation. A recipe pointing at a face nobody ships or a skill nobody packaged is a defect at check time, not a surprise at runtime.
-- One grammar across the family. Tool IDs follow seed's neutral grammar. This repository mirrors it locally. When the mirror and seed disagree, seed wins. Refresh the mirror in a drosera change, with the test that shows the disagreement is gone. A task that started in seed does not edit this repository. Until the mirror is refreshed, the disagreement is debt. Trellis may report it. That report is not permission for the seed task to grow into this checkout.
+- One shared grammar. Tool IDs follow seed's neutral grammar. This repository mirrors it locally. When the mirror and seed disagree, seed wins. Refresh the mirror in a drosera change, with the test that shows the disagreement is gone. A task that started in seed does not edit this repository. Until the mirror is refreshed, the disagreement is debt. Trellis may report it. That report is not permission for the seed task to grow into this checkout.
 
 ## Public safety
 
@@ -61,7 +61,7 @@ Do not add a connector, a registry server, or a live tool.
 | Tool faces, skills, hooks, cookbooks | `drosera` (here) |
 | Probes over those libraries | `trellis` |
 | The team workspace a person opens | `bloom` |
-| Family documentation, synced from every public repository | `docs` |
+| Shared documentation, synced from every public repository | `docs` |
 
 ## Skills
 

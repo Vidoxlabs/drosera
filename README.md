@@ -9,7 +9,7 @@ Tools, skills, hooks, and cookbooks
 
 Tooling for agents: tool faces, skills, hooks, cookbooks.
 
-Drosera is the tooling member of the bloom agent family. It defines the four packaging forms an agent works with beyond its own context. Tool faces are neutral definitions of what can be called, following seed's tool-id grammar. Skills are packaged instructions that grow context without granting authority. Hooks are deterministic checks, fail closed, bound to run events. Cookbooks are recipes that compose published faces and skills, resolved at validation.
+Drosera is the tooling system for the Vivarium agent platform. It defines the four packaging forms an agent works with beyond its own context. Tool faces are neutral definitions of what can be called, following seed's tool-id grammar. Skills are packaged instructions that grow context without granting authority. Hooks are deterministic checks, fail closed, bound to run events. Cookbooks are recipes that compose published faces and skills, resolved at validation.
 
 ## The name
 
@@ -37,9 +37,9 @@ Requires Node >= 22.13. Zero runtime dependencies.
 | `hooks.mjs` | Hook records: deterministic checks bound to run events, and the fail-closed hook pack. | `implemented` |
 | `cookbook.mjs` | Recipes composing faces and skills, with validation that every reference resolves. | `implemented` |
 
-## The family
+## The systems
 
-The family follows one design law: ordinary botanical words for public products, mirroring five flower-named personas ([the law](https://github.com/Vidoxlabs/capillary/blob/main/docs/family.md)).
+These systems follow one design law: ordinary botanical words for public products, named for what each system does ([the law](https://github.com/Vidoxlabs/capillary/blob/main/docs/systems.md)).
 
 | Name | Province |
 | :--- | :--- |
@@ -50,7 +50,7 @@ The family follows one design law: ordinary botanical words for public products,
 | `drosera` (this repo) | Tool faces, skills, hooks, cookbooks |
 | [`trellis`](https://github.com/Vidoxlabs/trellis) | Multi-point testing with dated evidence |
 | [`bloom`](https://github.com/Vidoxlabs/bloom) | The team workspace harness |
-| [`docs`](https://github.com/Vidoxlabs/docs) | Family documentation, synced from every public repository |
+| [`docs`](https://github.com/Vidoxlabs/docs) | Shared documentation, synced from every public repository |
 
 ## Documentation
 
@@ -58,7 +58,7 @@ The family follows one design law: ordinary botanical words for public products,
 - `docs/charter.md`: mission, principles, non-goals.
 - `docs/architecture.md`: the tentacles and how they compose.
 - `docs/contracts/`: the tool, skill, hook, and cookbook contracts.
-- `docs/interop.md`: how each sibling meets this fabric.
+- `docs/interop.md`: how each system meets this fabric.
 
 ## Development
 

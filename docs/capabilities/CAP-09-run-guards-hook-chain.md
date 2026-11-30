@@ -74,7 +74,7 @@ Note: `bloom` also records typed guard decision events (pass, warn, cut, compact
 - Silently truncating tool outputs without declaring `truncatedBytes` and full-output digest.
 - Treating compacted summaries as unlinked facts that survive a `myosotis` forget epoch bump on their source records.
 
-## Family rules and conflicts
+## Shared rules and conflicts
 
 - **Deterministic fail-closed hooks (`drosera`)**: A hook check is always a pure synchronous function; any throw is a failed check (`passed: false`), never skipped.
 - **No scope widening (`drosera`, `seed`)**: Guards can only tighten, pause, or stop execution; no guard can admit an unpermitted tool or bypass an owner gate.
